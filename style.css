@@ -1,0 +1,44 @@
+body{
+    background-color: rgb(223, 223, 163);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+h1{
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 500; 
+    text-align: center;
+    color: rgb(111, 54, 54);
+}
+textarea{
+    width: 500px;
+    height: 250px;
+    padding-top: 15px;
+    padding-left: 20px;
+    border-radius: 20px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+textarea::placeholder{
+    font-size: 15px;
+}
+button{
+    width: 100px;
+    height: 30px;
+    background-color: rgb(79, 139, 68);
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    color: white;
+    cursor: pointer;
+}
+
+@media (max-width:700px) {
+textarea{
+    width: 350px;
+    height: 200px;
+}
+    
+}
